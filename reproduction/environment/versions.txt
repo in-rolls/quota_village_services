@@ -1,0 +1,3 @@
+R 4.6.0
+testthat 3.3.2
+No random draws. No Stata executable found in the local environment.
