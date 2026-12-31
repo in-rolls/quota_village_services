@@ -2,7 +2,15 @@
 
 [Sathe et al. (2013), Economic and Political Weekly](https://www.jstor.org/stable/23391421) · [Exhibit ledger](reproduction/exhibits.csv) · [Original source](https://www.jstor.org/stable/23391421)
 
-**Do service and participation comparisons differ between election cohorts?** The participation gap in Table 5 is +6.10 points in the 2005 cohort and −3.73 in 2007. The comparison spans different villages surveyed in 2008. The village-level data needed for direct inference remain unavailable.
+**Does the participation comparison hold across election cohorts?** The sign changes between the two groups of villages surveyed in 2008. Twenty respondents shared each village leader.
+
+| Election cohort | Participation under female minus male leaders | Reported-data test p | Illustrative p with correlation .05 |
+|---|---:|---:|---:|
+| 2005 | +6.10 | .00010 | .005 |
+| 2007 | −3.73 | .024 | .106 |
+| Pooled | +3.03 | .020 | .097 |
+
+The last column assumes a correlation of .05 between respondents in the same village. The published summaries cannot establish that correlation. [Sensitivity calculations and sample counts](findings/f001_clustering/README.md).
 
 **Coverage.** 6 numbered tables mapped. Selected cells from 2 tables are transcribed. Zero original models rerun. No author code or survey deposit located. This is a local assessment of the available materials. No native run is certified.
 
@@ -19,6 +27,14 @@ The [companion analysis](https://github.com/in-rolls/quota_empowerment) uses the
 
 ## Reproduce
 
-Run `./reproduction/run.sh` with shasum and R to check the [transcribed cells](reproduction/published/) and rebuild the inventory. No microdata required. Each later check gives its own command.
+Run `./reproduction/run.sh` with shasum and R to check the [transcribed cells](reproduction/published/) and rebuild the inventory. No microdata required. Each finding also gives its own command.
 
 Use the [recorded environment](reproduction/environment/versions.txt) and run commands from the repository root. [Coverage and tolerances](reproduction/README.md) · [Earlier review](https://github.com/in-rolls/quota_spending_review/tree/8317c790dac1be69b4662f7d05229618585f4b0d). The tag `upstream_v1` identifies the archive or intake manifest.
+
+Install R with testthat. After the baseline above succeeds, run every finding from the repository root. The loop stops at the first failed check.
+
+```sh
+for script in findings/*/check.R; do
+  Rscript --vanilla "$script" || exit 1
+done
+```
