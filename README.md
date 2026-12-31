@@ -15,7 +15,7 @@ The [companion analysis](https://github.com/in-rolls/quota_empowerment) uses the
 | Rank | Finding and evidence | Implication |
 |---|---|---|
 | 1 | [Correlation within villages](https://github.com/in-rolls/quota_village_services/issues/2) · [PR 3](https://github.com/in-rolls/quota_village_services/pull/3) · [Files](findings/f001_clustering/README.md) | A hypothetical intravillage correlation of .0211 moves the overall participation p-value to .05. The 2005 cohort requires a much larger correlation. |
-| 2 | [Participation across cohorts](https://github.com/in-rolls/quota_village_services/issues/4) · [PR 5](https://github.com/in-rolls/quota_village_services/pull/5) · [Files](https://github.com/in-rolls/quota_village_services/tree/f002_labels/findings/f002_labels) | The male-led cohort difference gives z = 5.32 under the paper’s method. Its journal significance label disagrees with the discussion paper. |
+| 2 | [Participation across cohorts](https://github.com/in-rolls/quota_village_services/issues/4) · [PR 5](https://github.com/in-rolls/quota_village_services/pull/5) · [Files](findings/f002_labels/README.md) | The male-led cohort difference gives z = 5.32 under the paper’s method. Its journal significance label disagrees with the discussion paper. |
 
 ## Reproduce
 
