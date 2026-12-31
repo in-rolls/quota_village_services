@@ -38,3 +38,7 @@ for script in findings/*/check.R; do
   Rscript --vanilla "$script" || exit 1
 done
 ```
+
+### Bound village influence using the reported standard deviations
+
+[The 2005 participation gap and 2007 services gap retain their signs under every single village deletion consistent with the printed moments.](findings/f003_bounds/README.md) · [Issue 7](https://github.com/in-rolls/quota_village_services/issues/7)
